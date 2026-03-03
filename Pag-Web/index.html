@@ -1,0 +1,30 @@
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<title>Pag-Web</title>
+<link rel="stylesheet" href="estilo0.css">
+</head>
+
+<body>
+
+<div class="portada" id="portada">
+    <h1>Bienvenido a 𝓛𝓾𝔁𝓾𝓻𝔂 𝓬𝓪𝓻𝓼</h1>
+    
+    <a href="Inicio.html" class="boton" onclick="animar(event)">Entrar</a>
+</div>
+
+<script>
+function animar(e){
+    e.preventDefault(); // evita que cambie de página inmediatamente
+    
+    const portada = document.getElementById("portada");
+    portada.classList.add("subir");
+
+    setTimeout(function(){
+        window.location.href = "Inicio.html";
+    }, 1000); // 1 segundo (lo mismo que dura la animación)
+}
+</script>
+
+</body>
+</html>

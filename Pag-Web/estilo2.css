@@ -1,0 +1,97 @@
+body {
+    background-image: url("11.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+	left:0;
+    background-color: #8b0000;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    z-index: 1000;
+}
+
+header nav a {
+    color: white;
+    margin: 0 15px;
+}
+
+.contenedor-modelos {
+    margin-top: 150px; 
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.coche-card {
+    display: flex;
+    background-color: rgba(255, 255, 255, 0.9); 
+    margin-bottom: 30px;
+    width: 80%;
+    border-radius: 10px; 
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3); 
+    overflow: hidden;
+    align-items: center;
+}
+
+.imagen-coche {
+    flex: 1;
+}
+
+.imagen-coche img {
+    width: 100%;
+    display: block;
+}
+
+.info-coche {
+    flex: 1; 
+    padding: 30px;
+    color: #333;
+}
+
+
+.descarga {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #8b0000;
+    color: white;
+    border-radius: 5px;
+}
+
+.btn-descarga::before {
+    content: "⬇ ";
+    font-weight: bold;
+}
+
+.img {
+    display: block;
+    margin: 30px auto ; 
+ 
+}
+
+.form-container {
+    max-width: 500px;
+    margin: 300px auto 50px auto; 
+    background-color: #fff;
+    border-radius: 15px;
+}
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    width: 100%;
+    margin-top: 20px;
+    left: 0;
+	bottom:0;
+}
